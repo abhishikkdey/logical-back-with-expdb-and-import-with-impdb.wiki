@@ -12,3 +12,7 @@
 '!expdp system/oracle directory=sha dumpfile=scott.dmp logfile=scott.log schemas=scott'
 
 
+
+
+
+
