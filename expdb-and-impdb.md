@@ -8,8 +8,12 @@
 'grant read, write on directory sha to system;'
 
 
-
 '!expdp system/oracle directory=sha dumpfile=scott.dmp logfile=scott.log schemas=scott'
+
+<img width="877" height="506" alt="image" src="https://github.com/user-attachments/assets/337239e1-545d-4c27-a764-2aa56197959e" />
+
+
+
 
 
 
