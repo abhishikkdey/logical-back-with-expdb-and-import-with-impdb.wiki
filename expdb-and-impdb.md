@@ -30,6 +30,25 @@
 
 <img width="1231" height="319" alt="image" src="https://github.com/user-attachments/assets/ebef9fa4-9100-4118-9bce-b66d82beb7a8" />
 
+# to show parameter
+
+'expdp help=y'
+
+'select owner, directory_name,directory_path from dba_directories;'
+
+<img width="1010" height="451" alt="image" src="https://github.com/user-attachments/assets/af5f9432-0d31-4b80-80f6-3ce10ea19a0c" />
+
+'desc dba_datapump_jobs'
+
+<img width="1242" height="263" alt="image" src="https://github.com/user-attachments/assets/d98105c0-5d2b-4938-9f8b-508cc1d70aae" />
+
+'select OWNER_NAME, OWNER_NAME, OPERATION, JOB_MODE, STATE from dba_datapump_jobs;'
+
+
+
+
+
+
 
 
 
