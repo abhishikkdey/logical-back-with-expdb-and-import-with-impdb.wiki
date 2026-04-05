@@ -12,6 +12,9 @@
 
 <img width="877" height="506" alt="image" src="https://github.com/user-attachments/assets/337239e1-545d-4c27-a764-2aa56197959e" />
 
+# backup only emp table under scott schema
+
+
 
 
 
