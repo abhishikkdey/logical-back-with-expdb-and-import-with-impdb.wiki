@@ -14,6 +14,21 @@
 
 # backup only emp table under scott schema
 
+'!expdp system/oracle directory=sha dumpfile=emp.dmp schemas=scott.emp;'
+
+# backup tablespaces user
+
+'!expdp system/oracle directory=sha dumpfile=user.dmp tablespaces=users;'
+
+<img width="1079" height="503" alt="image" src="https://github.com/user-attachments/assets/b827ec28-d266-4287-aaf7-173606ea3e81" />
+
+
+# full backup
+
+'!expdp system/oracle directory=sha dumpfile=full_orcl.dmp logfile=full_orcl.log full=y job_name=full_orcl;'
+
+
+<img width="1231" height="319" alt="image" src="https://github.com/user-attachments/assets/ebef9fa4-9100-4118-9bce-b66d82beb7a8" />
 
 
 
