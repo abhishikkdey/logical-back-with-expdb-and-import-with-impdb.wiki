@@ -44,6 +44,15 @@
 
 'select OWNER_NAME, OWNER_NAME, OPERATION, JOB_MODE, STATE from dba_datapump_jobs;'
 
+# creating parfile for taking backup
+
+## making a parfile for tablespace backup
+
+<img width="485" height="151" alt="image" src="https://github.com/user-attachments/assets/901a0f6b-6344-46b5-8179-1ed9a41d4da6" />
+
+'expdp parfile=export_user.par;'
+
+
 
 
 
